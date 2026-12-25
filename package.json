@@ -1,0 +1,11 @@
+{
+"name": "sehrish-amin-se-241102-devops-lab08",
+"version": "1.0.0",
+"description": "DevOps Lecture 08 CI/CD assignment - Sehrish Amin (SE-241102)",
+"main": "app.js",
+"scripts": {
+"start": "node app.js"
+},
+"author": "Sehrish Amin (SE-241102)",
+"license": "MIT"
+}
